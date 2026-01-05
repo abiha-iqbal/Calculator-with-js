@@ -1,0 +1,52 @@
+*{
+   margin:0px;
+   padding:0px;
+   box-sizing:border-box;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body{
+    background-color:rgb(234, 203, 124);
+}
+
+h1{
+    color:#ffffff;
+    margin:1rem;
+}
+
+.container{
+    background: linear-gradient(45deg, #0a0a0a, #3a4452);
+    height:30rem;
+    width:20rem;
+    border:1px solid #717377;
+}
+
+#input-box{
+    height:4rem;
+    width:17rem;
+    font-size:2.5rem;
+    margin:1rem;
+    text-align:right;
+    cursor:pointer;
+}
+
+button{
+   height:60px;
+   width:60px;
+   border-radius:50%;
+   margin:0.4rem;
+   background-color:rgb(37, 37, 37);
+   color:#ffffff;
+   font-size:1rem;
+   cursor:pointer;
+   border:none;
+   box-shadow: -8px -8px 15px rgba(255, 255, 255, 0.1);
+} 
+
+.search{
+  color:yellowgreen;
+}
+
+.searchBtn{
+   background-color:orange;
+}
